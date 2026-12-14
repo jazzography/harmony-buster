@@ -723,12 +723,12 @@
       if (saved) userProgress = { ...userProgress, ...JSON.parse(saved) };
     } catch(e) {}
 
-    // Monthly code configuration. November remains unchanged.
+    // Monthly code configuration. Rotate on the first day of each month (Asia/Seoul).
     // Static-only convenience gate: localStorage/JS can be bypassed. Real paid
     // access requires server-side account entitlement checks on every request.
     const VIP_CODE_CONFIG = {
-      month: '2026-11',
-      sha256: '9a6280aadd84df72890daa7439a16996eb8a0d62320e4b973bac59cef6751bc7'
+      month: '2026-12',
+      sha256: '9dbffa2d272773020953c88e9cbf82b25cff4c0a0b8cecba568e0726e07b8304'
     };
     const ADVANCED_FREE_LIMIT = 20;
     function membershipMonth(date = new Date()) {
